@@ -1,0 +1,5 @@
+console.log("Program started")
+for(let i =5 ; i>=1; i--){
+    console.log(i)
+}
+console.log("Program started")
